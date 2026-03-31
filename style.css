@@ -1,0 +1,64 @@
+.custom-btn {
+            background-color: black;
+            color: white;
+            border: none;
+        }
+
+        .custom-btn:hover {
+            background-color: #333;
+            transform: scale(1.03);
+        }
+
+        .hero {
+            height: 550px;
+            width: 1890px;
+            background-image: url("images/home.png");
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            color: white;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .carousel {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .cards-section {
+            background: #e5e5e5;
+            padding: 60px 0;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        footer {
+    margin-top: auto;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
